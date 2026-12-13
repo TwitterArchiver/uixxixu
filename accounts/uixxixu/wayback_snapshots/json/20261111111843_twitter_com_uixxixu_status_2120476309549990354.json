@@ -1,0 +1,300 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1128010587089264640",
+    "conversation_id": "2120476309549990354",
+    "created_at": "2026-11-11T11:18:43.000Z",
+    "display_text_range": [
+      0,
+      6
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T12:18:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120476309549990354"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/murderuby/stat…",
+          "end": 30,
+          "expanded_url": "https://twitter.com/murderuby/status/2120113159176683723",
+          "start": 7,
+          "url": "https://t.co/9JYXHK46zX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120476309549990354",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120113159176683723",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "正在看实况捏 https://t.co/9JYXHK46zX"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 736,
+        "media_key": "3_2120113148963205120",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWwnrReWMAA31_2.jpg",
+        "width": 736
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1128010587089264640",
+        "conversation_id": "2120476309549990354",
+        "created_at": "2026-11-11T11:18:43.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T12:18:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120476309549990354"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/murderuby/stat…",
+              "end": 30,
+              "expanded_url": "https://twitter.com/murderuby/status/2120113159176683723",
+              "start": 7,
+              "url": "https://t.co/9JYXHK46zX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120476309549990354",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120113159176683723",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "正在看实况捏 https://t.co/9JYXHK46zX"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120113148963205120"
+          ]
+        },
+        "author_id": "1316786910803759106",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2120113159176683723",
+        "created_at": "2026-11-10T11:15:41.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T12:15:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120113159176683723"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/yJgqIuYoQv",
+              "end": 31,
+              "expanded_url": "https://x.com/murderuby/status/2120113159176683723/photo/1",
+              "media_key": "3_2120113148963205120",
+              "start": 8,
+              "url": "https://t.co/yJgqIuYoQv"
+            },
+            {
+              "display_url": "x.com/murderuby/stat…",
+              "end": 55,
+              "expanded_url": "https://twitter.com/murderuby/status/2119807893536960700",
+              "start": 32,
+              "url": "https://t.co/cO33MkXsK5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120113159176683723",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "3_2120113148963205120"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 47,
+          "impression_count": 9519,
+          "like_count": 934,
+          "quote_count": 5,
+          "reply_count": 7,
+          "retweet_count": 108
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119807893536960700",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "acendeu https://t.co/yJgqIuYoQv https://t.co/cO33MkXsK5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2019-05-13T18:54:16.000Z",
+        "description": "未来/现实失败的中年女人？/永远的宝贝妹妹小盐@Xxnay0621/我的狗@takanashi110998/不混圈\n/勿问渠道/遵医嘱有处方合理使用药物\n提问箱：https://t.co/zxDVG8QqTP",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 33,
+                "start": 23,
+                "username": "Xxnay0621"
+              },
+              {
+                "end": 53,
+                "start": 37,
+                "username": "takanashi110998"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "valence.top/ask/gvu8cyxt3",
+                "end": 104,
+                "expanded_url": "https://valence.top/ask/gvu8cyxt3",
+                "start": 81,
+                "url": "https://t.co/zxDVG8QqTP"
+              }
+            ]
+          }
+        },
+        "id": "1128010587089264640",
+        "is_identity_verified": false,
+        "location": "拓麻歌子星球",
+        "most_recent_tweet_id": "2120476309549990354",
+        "name": "镇静药物全是梦",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1128010587089264640/1766977035",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119086240050163712/CQGzsljy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2640,
+          "following_count": 633,
+          "like_count": 8010,
+          "listed_count": 0,
+          "media_count": 572,
+          "tweet_count": 5804
+        },
+        "url": "",
+        "username": "uixxixu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-10-15T17:04:10.000Z",
+        "description": "yeshua e monkey d luffy \n\nnerdolices e e-sports",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "",
+                "end": 23,
+                "expanded_url": "",
+                "start": 0,
+                "url": "https://t.co/8GURgurOQp"
+              }
+            ]
+          }
+        },
+        "id": "1316786910803759106",
+        "is_identity_verified": true,
+        "location": "2001",
+        "most_recent_tweet_id": "2120458816688931170",
+        "name": "¡mariana! 🏴‍☠️🇧🇷",
+        "pinned_tweet_id": "2112714891513549263",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1316786910803759106/1791465233",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112300169626599424/WWRddH-F_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9435,
+          "following_count": 1909,
+          "like_count": 87082,
+          "listed_count": 17,
+          "media_count": 3947,
+          "tweet_count": 41728
+        },
+        "url": "https://t.co/8GURgurOQp",
+        "username": "murderuby",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

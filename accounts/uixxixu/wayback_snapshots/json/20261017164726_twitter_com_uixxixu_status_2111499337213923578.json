@@ -1,0 +1,359 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1128010587089264640",
+    "conversation_id": "2111485676403482995",
+    "created_at": "2026-10-17T16:47:26.000Z",
+    "display_text_range": [
+      13,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T17:47:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111499337213923578"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1781745564738281472",
+          "start": 0,
+          "username": "Stolly21_TG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111499337213923578",
+    "in_reply_to_user_id": "1781745564738281472",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111485676403482995",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Stolly21_TG 啊啊啊"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1080,
+        "media_key": "3_2111485637685899264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU2BABabcAACjBl.jpg",
+        "width": 1080
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2111485646691008512",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU2BAi9agAASvPl.jpg",
+        "width": 2304
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2111485655025143808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU2BBCAbUAApI5m.jpg",
+        "width": 2300
+      },
+      {
+        "height": 2304,
+        "media_key": "3_2111485664005074944",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU2BBjdaMAAgvzw.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1128010587089264640",
+        "conversation_id": "2111485676403482995",
+        "created_at": "2026-10-17T16:47:26.000Z",
+        "display_text_range": [
+          13,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T17:47:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111499337213923578"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1781745564738281472",
+              "start": 0,
+              "username": "Stolly21_TG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111499337213923578",
+        "in_reply_to_user_id": "1781745564738281472",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111485676403482995",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Stolly21_TG 啊啊啊"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111485637685899264",
+            "3_2111485646691008512",
+            "3_2111485655025143808",
+            "3_2111485664005074944"
+          ]
+        },
+        "author_id": "1781745564738281472",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2111485676403482995",
+        "created_at": "2026-10-17T15:53:09.000Z",
+        "display_text_range": [
+          0,
+          72
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T16:53:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111485676403482995"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/VVd3OpLwvF",
+              "end": 96,
+              "expanded_url": "https://x.com/Stolly21_TG/status/2111485676403482995/photo/1",
+              "media_key": "3_2111485637685899264",
+              "start": 73,
+              "url": "https://t.co/VVd3OpLwvF"
+            },
+            {
+              "display_url": "pic.x.com/VVd3OpLwvF",
+              "end": 96,
+              "expanded_url": "https://x.com/Stolly21_TG/status/2111485676403482995/photo/1",
+              "media_key": "3_2111485646691008512",
+              "start": 73,
+              "url": "https://t.co/VVd3OpLwvF"
+            },
+            {
+              "display_url": "pic.x.com/VVd3OpLwvF",
+              "end": 96,
+              "expanded_url": "https://x.com/Stolly21_TG/status/2111485676403482995/photo/1",
+              "media_key": "3_2111485655025143808",
+              "start": 73,
+              "url": "https://t.co/VVd3OpLwvF"
+            },
+            {
+              "display_url": "pic.x.com/VVd3OpLwvF",
+              "end": 96,
+              "expanded_url": "https://x.com/Stolly21_TG/status/2111485676403482995/photo/1",
+              "media_key": "3_2111485664005074944",
+              "start": 73,
+              "url": "https://t.co/VVd3OpLwvF"
+            },
+            {
+              "display_url": "x.com/Stolly21_TG/st…",
+              "end": 120,
+              "expanded_url": "https://twitter.com/Stolly21_TG/status/2111471826786451524",
+              "start": 97,
+              "url": "https://t.co/lOYasN1jiJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111485676403482995",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111485637685899264"
+          },
+          {
+            "media_key": "3_2111485646691008512"
+          },
+          {
+            "media_key": "3_2111485655025143808"
+          },
+          {
+            "media_key": "3_2111485664005074944"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 410,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111471826786451524",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我现在才想起翻相册！一盒安非他酮 8t*50多多 不知道多少t*2mg 氯硝 一瓶白兔 半瓶晚安 一把绿普 和不知道多少拉莫三嗪。马化腾我会死吗 https://t.co/VVd3OpLwvF https://t.co/lOYasN1jiJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2019-05-13T18:54:16.000Z",
+        "description": "未来/现实失败的中年女人？/永远的宝贝妹妹小盐@Xxnay0621/我的狗@takanashi110998/不混圈\n/勿问渠道/遵医嘱有处方合理使用药物\n提问箱：https://t.co/zxDVG8QqTP",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 33,
+                "start": 23,
+                "username": "Xxnay0621"
+              },
+              {
+                "end": 53,
+                "start": 37,
+                "username": "takanashi110998"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "valence.top/ask/gvu8cyxt3",
+                "end": 104,
+                "expanded_url": "https://valence.top/ask/gvu8cyxt3",
+                "start": 81,
+                "url": "https://t.co/zxDVG8QqTP"
+              }
+            ]
+          }
+        },
+        "id": "1128010587089264640",
+        "is_identity_verified": false,
+        "location": "拓麻歌子星球",
+        "most_recent_tweet_id": "2111499337213923578",
+        "name": "镇静药物全是梦",
+        "pinned_tweet_id": "2108886450255311050",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1128010587089264640/1766977035",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047434191672164352/lyFNZo5S_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2611,
+          "following_count": 612,
+          "like_count": 7718,
+          "listed_count": 0,
+          "media_count": 553,
+          "tweet_count": 5612
+        },
+        "url": "",
+        "username": "uixxixu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-04-20T18:03:50.000Z",
+        "description": "另一个我：@shuniu21 \n学习药理的oder、ed蛆、162cm35kg、鼻吸130mgDPT存活、休学无所事事、尼古丁依赖持续、外出无能家里蹲。（互fo欢迎~查成分回fo回私信这些！有时候没及时回是上限了。。等等我´꒳` ）BTW 好想有人能莫名私我一串口令啊⩌⩊⩌",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 5,
+                "username": "shuniu21"
+              }
+            ]
+          }
+        },
+        "id": "1781745564738281472",
+        "is_identity_verified": false,
+        "location": "在化学极乐世界无实体的电子枢纽ww",
+        "most_recent_tweet_id": "2111499348844679402",
+        "name": "枢纽Toky",
+        "pinned_tweet_id": "2108233279229047033",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1781745564738281472/1780291296",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059978102059696128/DD34Uxdu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 964,
+          "following_count": 388,
+          "like_count": 2384,
+          "listed_count": 2,
+          "media_count": 157,
+          "tweet_count": 915
+        },
+        "url": "",
+        "username": "Stolly21_TG",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

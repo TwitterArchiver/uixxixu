@@ -1,0 +1,347 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1128010587089264640",
+    "conversation_id": "2131018204701204488",
+    "created_at": "2026-12-10T13:28:27.000Z",
+    "display_text_range": [
+      0,
+      5
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T14:28:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2131018204701204488"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/meowmeows2004/…",
+          "end": 29,
+          "expanded_url": "https://twitter.com/meowmeows2004/status/2130655655099035833",
+          "start": 6,
+          "url": "https://t.co/8Jd3jFN53W"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131018204701204488",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130655655099035833",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "很美很好玩 https://t.co/8Jd3jFN53W"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 400,
+        "media_key": "16_2130655635348004864",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HZGcAvuaIAAYwSy.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HZGcAvuaIAAYwSy.mp4"
+          }
+        ],
+        "width": 540
+      },
+      {
+        "height": 640,
+        "media_key": "3_2130655635348049920",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZGcAvua0AA7usi.jpg",
+        "width": 640
+      },
+      {
+        "height": 300,
+        "media_key": "3_2130655635343831040",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZGcAvtacAAH5Xr.jpg",
+        "width": 300
+      },
+      {
+        "height": 522,
+        "media_key": "16_2130655635343908864",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HZGcAvtboAAZ4h9.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HZGcAvtboAAZ4h9.mp4"
+          }
+        ],
+        "width": 500
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1128010587089264640",
+        "conversation_id": "2131018204701204488",
+        "created_at": "2026-12-10T13:28:27.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T14:28:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131018204701204488"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/meowmeows2004/…",
+              "end": 29,
+              "expanded_url": "https://twitter.com/meowmeows2004/status/2130655655099035833",
+              "start": 6,
+              "url": "https://t.co/8Jd3jFN53W"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131018204701204488",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130655655099035833",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "很美很好玩 https://t.co/8Jd3jFN53W"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2130655635348004864",
+            "3_2130655635348049920",
+            "3_2130655635343831040",
+            "16_2130655635343908864"
+          ]
+        },
+        "author_id": "1627310665731018752",
+        "conversation_id": "2130655655099035833",
+        "created_at": "2026-12-09T13:27:48.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T14:27:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130655655099035833"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/dfx3HInSbl",
+              "end": 86,
+              "expanded_url": "https://x.com/meowmeows2004/status/2130655655099035833/photo/1",
+              "media_key": "16_2130655635348004864",
+              "start": 63,
+              "url": "https://t.co/dfx3HInSbl"
+            },
+            {
+              "display_url": "pic.x.com/dfx3HInSbl",
+              "end": 86,
+              "expanded_url": "https://x.com/meowmeows2004/status/2130655655099035833/photo/2",
+              "media_key": "3_2130655635348049920",
+              "start": 63,
+              "url": "https://t.co/dfx3HInSbl"
+            },
+            {
+              "display_url": "pic.x.com/dfx3HInSbl",
+              "end": 86,
+              "expanded_url": "https://x.com/meowmeows2004/status/2130655655099035833/photo/3",
+              "media_key": "3_2130655635343831040",
+              "start": 63,
+              "url": "https://t.co/dfx3HInSbl"
+            },
+            {
+              "display_url": "pic.x.com/dfx3HInSbl",
+              "end": 86,
+              "expanded_url": "https://x.com/meowmeows2004/status/2130655655099035833/photo/4",
+              "media_key": "16_2130655635343908864",
+              "start": 63,
+              "url": "https://t.co/dfx3HInSbl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130655655099035833",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "16_2130655635348004864"
+          },
+          {
+            "media_key": "3_2130655635348049920"
+          },
+          {
+            "media_key": "3_2130655635343831040"
+          },
+          {
+            "media_key": "16_2130655635343908864"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 84,
+          "impression_count": 9149,
+          "like_count": 956,
+          "quote_count": 11,
+          "reply_count": 8,
+          "retweet_count": 151
+        },
+        "reply_settings": "everyone",
+        "text": "was anyone else obsessed with alice madness returns growing up https://t.co/dfx3HInSbl"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2019-05-13T18:54:16.000Z",
+        "description": "未来/现实失败的中年女人？/永远的宝贝妹妹小盐@Xxnay0621/我的狗@takanashi110998/不混圈\n/勿问渠道/遵医嘱有处方合理使用药物\n提问箱：https://t.co/zxDVG8QqTP",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 33,
+                "start": 23,
+                "username": "Xxnay0621"
+              },
+              {
+                "end": 53,
+                "start": 37,
+                "username": "takanashi110998"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "valence.top/ask/gvu8cyxt3",
+                "end": 104,
+                "expanded_url": "https://valence.top/ask/gvu8cyxt3",
+                "start": 81,
+                "url": "https://t.co/zxDVG8QqTP"
+              }
+            ]
+          }
+        },
+        "id": "1128010587089264640",
+        "is_identity_verified": false,
+        "location": "拓麻歌子星球",
+        "most_recent_tweet_id": "2131018204701204488",
+        "name": "镇静药物全是梦",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1128010587089264640/1766977035",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123816689686945792/AKYxYdBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2717,
+          "following_count": 627,
+          "like_count": 8304,
+          "listed_count": 0,
+          "media_count": 588,
+          "tweet_count": 5996
+        },
+        "url": "",
+        "username": "uixxixu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-02-19T14:14:41.000Z",
+        "description": "ㅤ ﹒ 𝟤𝟤 ﹕☆🩹🧁\nㅤ ﹟ 𝓈𝒽𝑒 · 𝒽𝑒𝓇 ㅤ࣭ ㅤׂ 🇦🇺 + 𝓆𝓊𝑒𝑒𝓇 🪽💉\n : ᯓ 𝐼𝒩𝒯𝒥 ! ﹐ 𑣲⋆ 𝑀𝒟𝒩𝐼⋆౨ৎ˚⟡˖ ࣪",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/j.adorelatte?r…",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/j.adorelatte?rpxt=aHFvanJrenV2eW1m&utm_source=qr",
+                "start": 0,
+                "url": "https://t.co/zkRkq8lHFy"
+              }
+            ]
+          }
+        },
+        "id": "1627310665731018752",
+        "is_identity_verified": false,
+        "location": " $𝟤𝟢 𝒹𝓂 𝒻𝑒𝑒 𐙚₊˚ 𓉸ྀི",
+        "most_recent_tweet_id": "2131007613714501974",
+        "name": "𝓀𝒾𝓇𝒶 ^ྀི . ꕤ ｡°",
+        "pinned_tweet_id": "2127379929772024129",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1627310665731018752/1795452842",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129668273931476992/FYRJgU3T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 401,
+          "following_count": 396,
+          "like_count": 4939,
+          "listed_count": 0,
+          "media_count": 108,
+          "tweet_count": 1140
+        },
+        "url": "https://t.co/zkRkq8lHFy",
+        "username": "meowmeows2004",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

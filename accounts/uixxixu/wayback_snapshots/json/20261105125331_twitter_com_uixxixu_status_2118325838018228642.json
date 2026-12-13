@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1128010587089264640",
+    "conversation_id": "2117611081006829880",
+    "created_at": "2026-11-05T12:53:31.000Z",
+    "display_text_range": [
+      15,
+      63
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T13:53:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118325838018228642"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1566598771160793088",
+          "start": 0,
+          "username": "MaruyamaKaeru"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118325838018228642",
+    "in_reply_to_user_id": "1566598771160793088",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117621661549887990",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MaruyamaKaeru 承诺挣了钱就给我妈买东西 让生活品质变好一点之类的事 但是根本挣不到钱T_T 甚至有时候下不了床"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1128010587089264640",
+        "conversation_id": "2117611081006829880",
+        "created_at": "2026-11-05T12:53:31.000Z",
+        "display_text_range": [
+          15,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T13:53:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118325838018228642"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1566598771160793088",
+              "start": 0,
+              "username": "MaruyamaKaeru"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118325838018228642",
+        "in_reply_to_user_id": "1566598771160793088",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117621661549887990",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MaruyamaKaeru 承诺挣了钱就给我妈买东西 让生活品质变好一点之类的事 但是根本挣不到钱T_T 甚至有时候下不了床"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1566598771160793088",
+        "conversation_id": "2117611081006829880",
+        "created_at": "2026-11-03T14:15:22.000Z",
+        "display_text_range": [
+          9,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T15:15:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117621661549887990"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1128010587089264640",
+              "start": 0,
+              "username": "uixxixu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117621661549887990",
+        "in_reply_to_user_id": "1128010587089264640",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 27,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117611081006829880",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@uixxixu 姐姐你怎么啦"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2019-05-13T18:54:16.000Z",
+        "description": "未来/现实失败的中年女人？/永远的宝贝妹妹小盐@Xxnay0621/我的狗@takanashi110998/不混圈\n/勿问渠道/遵医嘱有处方合理使用药物\n提问箱：https://t.co/zxDVG8QqTP",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 33,
+                "start": 23,
+                "username": "Xxnay0621"
+              },
+              {
+                "end": 53,
+                "start": 37,
+                "username": "takanashi110998"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "valence.top/ask/gvu8cyxt3",
+                "end": 104,
+                "expanded_url": "https://valence.top/ask/gvu8cyxt3",
+                "start": 81,
+                "url": "https://t.co/zxDVG8QqTP"
+              }
+            ]
+          }
+        },
+        "id": "1128010587089264640",
+        "is_identity_verified": false,
+        "location": "拓麻歌子星球",
+        "most_recent_tweet_id": "2118325838018228642",
+        "name": "镇静药物全是梦",
+        "pinned_tweet_id": "2108886450255311050",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1128010587089264640/1766977035",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047434191672164352/lyFNZo5S_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2634,
+          "following_count": 622,
+          "like_count": 7870,
+          "listed_count": 0,
+          "media_count": 570,
+          "tweet_count": 5755
+        },
+        "url": "",
+        "username": "uixxixu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-09-05T01:27:51.000Z",
+        "description": "🐸蛙/咖啡/She/They 🏳️‍⚧️MtX/酷儿/激素服用中 \n🍥04年/17年HRT 🧠BPD 👁️OD  💛邪恶暴露狂 \n⚠️安娜其康米/酷儿女权 👽数学/商科/编程 🖤神秘neet族",
+        "id": "1566598771160793088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118322763945680914",
+        "name": "wako",
+        "pinned_tweet_id": "2097047080758091986",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1566598771160793088/1781587517",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2066753837030060032/0o_5RUn4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 175,
+          "following_count": 184,
+          "like_count": 9070,
+          "listed_count": 0,
+          "media_count": 335,
+          "tweet_count": 2120
+        },
+        "url": "",
+        "username": "MaruyamaKaeru",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

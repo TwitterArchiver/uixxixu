@@ -1,0 +1,334 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1128010587089264640",
+    "conversation_id": "2127409097192714380",
+    "created_at": "2026-11-30T14:27:08.000Z",
+    "display_text_range": [
+      0,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T15:27:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127409097192714380"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 49,
+          "id": "1720665183188922368",
+          "start": 44,
+          "username": "grok"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "x.com/whw8964001/sta…",
+          "end": 73,
+          "expanded_url": "https://twitter.com/whw8964001/status/2127379943353135501",
+          "start": 50,
+          "url": "https://t.co/ewzHWxnDmY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127409097192714380",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127379943353135501",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "根据我的所有帖子，请告诉我一个在与你长时间交谈中，最像我的人物。只需说出他的名字即可。\n@grok https://t.co/ewzHWxnDmY"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1128010587089264640",
+        "conversation_id": "2127409097192714380",
+        "created_at": "2026-11-30T14:27:08.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T15:27:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127409097192714380"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 49,
+              "id": "1720665183188922368",
+              "start": 44,
+              "username": "grok"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/whw8964001/sta…",
+              "end": 73,
+              "expanded_url": "https://twitter.com/whw8964001/status/2127379943353135501",
+              "start": 50,
+              "url": "https://t.co/ewzHWxnDmY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127409097192714380",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127379943353135501",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "根据我的所有帖子，请告诉我一个在与你长时间交谈中，最像我的人物。只需说出他的名字即可。\n@grok https://t.co/ewzHWxnDmY"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077920728452853763",
+        "conversation_id": "2127379943353135501",
+        "created_at": "2026-11-30T12:31:17.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T13:31:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127379943353135501"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 49,
+              "id": "1720665183188922368",
+              "start": 44,
+              "username": "grok"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/Hkcdm799/statu…",
+              "end": 73,
+              "expanded_url": "https://twitter.com/Hkcdm799/status/2127377115544695227",
+              "start": 50,
+              "url": "https://t.co/Wbs8mblf0O"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127379943353135501",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 140,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127377115544695227",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "根据我的所有帖子，请告诉我一个在与你长时间交谈中，最像我的人物。只需说出他的名字即可。\n@grok https://t.co/Wbs8mblf0O"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2019-05-13T18:54:16.000Z",
+        "description": "未来/现实失败的中年女人？/永远的宝贝妹妹小盐@Xxnay0621/我的狗@takanashi110998/不混圈\n/勿问渠道/遵医嘱有处方合理使用药物\n提问箱：https://t.co/zxDVG8QqTP",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 33,
+                "start": 23,
+                "username": "Xxnay0621"
+              },
+              {
+                "end": 53,
+                "start": 37,
+                "username": "takanashi110998"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "valence.top/ask/gvu8cyxt3",
+                "end": 104,
+                "expanded_url": "https://valence.top/ask/gvu8cyxt3",
+                "start": 81,
+                "url": "https://t.co/zxDVG8QqTP"
+              }
+            ]
+          }
+        },
+        "id": "1128010587089264640",
+        "is_identity_verified": false,
+        "location": "拓麻歌子星球",
+        "most_recent_tweet_id": "2127409097192714380",
+        "name": "镇静药物全是梦",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1128010587089264640/1766977035",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123816689686945792/AKYxYdBk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2616,
+          "following_count": 623,
+          "like_count": 8194,
+          "listed_count": 0,
+          "media_count": 584,
+          "tweet_count": 5915
+        },
+        "url": "",
+        "username": "uixxixu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-17T00:59:28.000Z",
+        "description": "07上半年丨无证不含糖丨MTF OR MTX丨中国特色健全丨疑似AuDHD BPD丨INFP-T丨强迫症癔症主体丨怕光 怕冷丨可墙内可线下｜左派同志互fo丨分裂碎片化政治经济学 哲学丨oder丨🇹🇼🏳️‍🌈🎌丨💧🏳️‍⚧️🤚\n主人:@misumikaede3\n认知功能障碍，言语障碍",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 129,
+                "start": 116,
+                "username": "misumikaede3"
+              }
+            ]
+          }
+        },
+        "id": "2077920728452853763",
+        "is_identity_verified": false,
+        "location": "中南海",
+        "most_recent_tweet_id": "2127380290121392430",
+        "name": "偶然相遇的客体平田",
+        "pinned_tweet_id": "2114273836510441645",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077920728452853763/1792900283",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117965208429985792/bouuNBV5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 116,
+          "following_count": 115,
+          "like_count": 1439,
+          "listed_count": 0,
+          "media_count": 20,
+          "tweet_count": 1133
+        },
+        "url": "",
+        "username": "whw8964001",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_bigger.jpg",
+          "description": "SpaceX Super Intelligence",
+          "url": "https://twitter.com/SpaceXSI",
+          "user_id": [
+            "1661523610111193088"
+          ]
+        },
+        "created_at": "2023-11-04T04:52:34.000Z",
+        "description": "@grok it",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 5,
+                "start": 0,
+                "username": "grok"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "grok.com/download",
+                "end": 23,
+                "expanded_url": "http://grok.com/download",
+                "start": 0,
+                "url": "https://t.co/fqNKQSjjG9"
+              }
+            ]
+          }
+        },
+        "id": "1720665183188922368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127409112111579184",
+        "name": "Grok",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720665183188922368/1778202520",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9464901,
+          "following_count": 4,
+          "like_count": 146,
+          "listed_count": 8311,
+          "media_count": 4120797,
+          "tweet_count": 153412469
+        },
+        "url": "https://t.co/fqNKQSjjG9",
+        "username": "grok",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

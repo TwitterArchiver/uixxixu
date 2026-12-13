@@ -1,0 +1,309 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111377715777699840",
+        "3_2111377715802808320",
+        "3_2111377715769249792",
+        "3_2111377715777667072"
+      ]
+    },
+    "author_id": "1128010587089264640",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2111377732944965835",
+    "created_at": "2026-10-17T08:44:13.000Z",
+    "display_text_range": [
+      0,
+      3
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T09:44:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111377732944965835"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/HVdL77jqU7",
+          "end": 27,
+          "expanded_url": "https://x.com/uixxixu/status/2111377732944965835/photo/1",
+          "media_key": "3_2111377715777699840",
+          "start": 4,
+          "url": "https://t.co/HVdL77jqU7"
+        },
+        {
+          "display_url": "pic.x.com/HVdL77jqU7",
+          "end": 27,
+          "expanded_url": "https://x.com/uixxixu/status/2111377732944965835/photo/1",
+          "media_key": "3_2111377715802808320",
+          "start": 4,
+          "url": "https://t.co/HVdL77jqU7"
+        },
+        {
+          "display_url": "pic.x.com/HVdL77jqU7",
+          "end": 27,
+          "expanded_url": "https://x.com/uixxixu/status/2111377732944965835/photo/1",
+          "media_key": "3_2111377715769249792",
+          "start": 4,
+          "url": "https://t.co/HVdL77jqU7"
+        },
+        {
+          "display_url": "pic.x.com/HVdL77jqU7",
+          "end": 27,
+          "expanded_url": "https://x.com/uixxixu/status/2111377732944965835/photo/1",
+          "media_key": "3_2111377715777667072",
+          "start": 4,
+          "url": "https://t.co/HVdL77jqU7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111377732944965835",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2111377715777699840"
+      },
+      {
+        "media_key": "3_2111377715802808320"
+      },
+      {
+        "media_key": "3_2111377715769249792"
+      },
+      {
+        "media_key": "3_2111377715777667072"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "疲惫感 https://t.co/HVdL77jqU7"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2111377715777699840",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU0e2I-bAAAidl7.jpg",
+        "width": 1153
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2111377715802808320",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU0e2JEaIAAUZea.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2111377715769249792",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU0e2I8aEAAdWiv.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1920,
+        "media_key": "3_2111377715777667072",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU0e2I-agAA5qgq.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111377715777699840",
+            "3_2111377715802808320",
+            "3_2111377715769249792",
+            "3_2111377715777667072"
+          ]
+        },
+        "author_id": "1128010587089264640",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2111377732944965835",
+        "created_at": "2026-10-17T08:44:13.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T09:44:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111377732944965835"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/HVdL77jqU7",
+              "end": 27,
+              "expanded_url": "https://x.com/uixxixu/status/2111377732944965835/photo/1",
+              "media_key": "3_2111377715777699840",
+              "start": 4,
+              "url": "https://t.co/HVdL77jqU7"
+            },
+            {
+              "display_url": "pic.x.com/HVdL77jqU7",
+              "end": 27,
+              "expanded_url": "https://x.com/uixxixu/status/2111377732944965835/photo/1",
+              "media_key": "3_2111377715802808320",
+              "start": 4,
+              "url": "https://t.co/HVdL77jqU7"
+            },
+            {
+              "display_url": "pic.x.com/HVdL77jqU7",
+              "end": 27,
+              "expanded_url": "https://x.com/uixxixu/status/2111377732944965835/photo/1",
+              "media_key": "3_2111377715769249792",
+              "start": 4,
+              "url": "https://t.co/HVdL77jqU7"
+            },
+            {
+              "display_url": "pic.x.com/HVdL77jqU7",
+              "end": 27,
+              "expanded_url": "https://x.com/uixxixu/status/2111377732944965835/photo/1",
+              "media_key": "3_2111377715777667072",
+              "start": 4,
+              "url": "https://t.co/HVdL77jqU7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111377732944965835",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2111377715777699840"
+          },
+          {
+            "media_key": "3_2111377715802808320"
+          },
+          {
+            "media_key": "3_2111377715769249792"
+          },
+          {
+            "media_key": "3_2111377715777667072"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "疲惫感 https://t.co/HVdL77jqU7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2019-05-13T18:54:16.000Z",
+        "description": "未来/现实失败的中年女人？/永远的宝贝妹妹小盐@Xxnay0621/我的狗@takanashi110998/不混圈\n/勿问渠道/遵医嘱有处方合理使用药物\n提问箱：https://t.co/zxDVG8QqTP",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 33,
+                "start": 23,
+                "username": "Xxnay0621"
+              },
+              {
+                "end": 53,
+                "start": 37,
+                "username": "takanashi110998"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "valence.top/ask/gvu8cyxt3",
+                "end": 104,
+                "expanded_url": "https://valence.top/ask/gvu8cyxt3",
+                "start": 81,
+                "url": "https://t.co/zxDVG8QqTP"
+              }
+            ]
+          }
+        },
+        "id": "1128010587089264640",
+        "is_identity_verified": false,
+        "location": "拓麻歌子星球",
+        "most_recent_tweet_id": "2111377732944965835",
+        "name": "镇静药物全是梦",
+        "pinned_tweet_id": "2108886450255311050",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1128010587089264640/1766977035",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047434191672164352/lyFNZo5S_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2608,
+          "following_count": 613,
+          "like_count": 7675,
+          "listed_count": 0,
+          "media_count": 551,
+          "tweet_count": 5587
+        },
+        "url": "",
+        "username": "uixxixu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

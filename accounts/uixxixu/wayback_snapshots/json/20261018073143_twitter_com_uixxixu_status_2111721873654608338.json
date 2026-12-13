@@ -1,0 +1,271 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1128010587089264640",
+    "conversation_id": "2111721873654608338",
+    "created_at": "2026-10-18T07:31:43.000Z",
+    "display_text_range": [
+      0,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T08:31:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111721873654608338"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/erosandthanato…",
+          "end": 31,
+          "expanded_url": "https://twitter.com/erosandthanato/status/2111571477359452430",
+          "start": 8,
+          "url": "https://t.co/LRQIz6f6he"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111721873654608338",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111571477359452430",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "间歇性2.0！ https://t.co/LRQIz6f6he"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2565,
+        "media_key": "3_2111571469050474496",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU3PEEKacAAejAG.jpg",
+        "width": 1849
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1128010587089264640",
+        "conversation_id": "2111721873654608338",
+        "created_at": "2026-10-18T07:31:43.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T08:31:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111721873654608338"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/erosandthanato…",
+              "end": 31,
+              "expanded_url": "https://twitter.com/erosandthanato/status/2111571477359452430",
+              "start": 8,
+              "url": "https://t.co/LRQIz6f6he"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111721873654608338",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111571477359452430",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "间歇性2.0！ https://t.co/LRQIz6f6he"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111571469050474496"
+          ]
+        },
+        "author_id": "2039759103665278976",
+        "conversation_id": "2111571477359452430",
+        "created_at": "2026-10-17T21:34:05.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T22:34:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111571477359452430"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/gkUbajv1IU",
+              "end": 63,
+              "expanded_url": "https://x.com/ErosandThanato/status/2111571477359452430/photo/1",
+              "media_key": "3_2111571469050474496",
+              "start": 40,
+              "url": "https://t.co/gkUbajv1IU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111571477359452430",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111571469050474496"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 130,
+          "like_count": 5,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "这里是间歇性二号机！ 因为前世的号被同行恶意举报已经没了所以想寻回互foQAQ https://t.co/gkUbajv1IU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2019-05-13T18:54:16.000Z",
+        "description": "未来/现实失败的中年女人？/永远的宝贝妹妹小盐@Xxnay0621/我的狗@takanashi110998/不混圈\n/勿问渠道/遵医嘱有处方合理使用药物\n提问箱：https://t.co/zxDVG8QqTP",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 33,
+                "start": 23,
+                "username": "Xxnay0621"
+              },
+              {
+                "end": 53,
+                "start": 37,
+                "username": "takanashi110998"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "valence.top/ask/gvu8cyxt3",
+                "end": 104,
+                "expanded_url": "https://valence.top/ask/gvu8cyxt3",
+                "start": 81,
+                "url": "https://t.co/zxDVG8QqTP"
+              }
+            ]
+          }
+        },
+        "id": "1128010587089264640",
+        "is_identity_verified": false,
+        "location": "拓麻歌子星球",
+        "most_recent_tweet_id": "2111721873654608338",
+        "name": "镇静药物全是梦",
+        "pinned_tweet_id": "2108886450255311050",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1128010587089264640/1766977035",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047434191672164352/lyFNZo5S_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2618,
+          "following_count": 613,
+          "like_count": 7720,
+          "listed_count": 0,
+          "media_count": 554,
+          "tweet_count": 5617
+        },
+        "url": "",
+        "username": "uixxixu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-02T17:37:46.000Z",
+        "description": "前世@jianxiexingnb\n雪尘贩卖中 私信问价 买五送一  暂不加墙内\n间歇性 叫我墨水和🦭都可以/女♀️/10高中/双相I型/od/🩸🔪/无性恋/超级喜欢互动/全性别友好/文艺逼/同类互fo✧٩(ˊωˋ*)و✧/直fo就🉑 看到了就会回  没有回的请私信/问我匿名问答↓可以获得我的亲手手写回答加海豹画",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 2,
+                "username": "jianxiexingnb"
+              }
+            ]
+          }
+        },
+        "id": "2039759103665278976",
+        "is_identity_verified": false,
+        "location": "超脫於宇宙之外",
+        "most_recent_tweet_id": "2111634068282728463",
+        "name": "间歇性2.0",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2039759103665278976/1778562730",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111568591548252160/HV6cdgY7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 21,
+          "following_count": 30,
+          "like_count": 40,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 5
+        },
+        "url": "",
+        "username": "ErosandThanato",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

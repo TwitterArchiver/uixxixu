@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1128010587089264640",
+    "conversation_id": "2112908975712993302",
+    "created_at": "2026-10-22T07:45:35.000Z",
+    "display_text_range": [
+      15,
+      145
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T08:45:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113174916128522464"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1626209229542666240",
+          "start": 0,
+          "username": "Himenoskyland"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113174916128522464",
+    "in_reply_to_user_id": "1626209229542666240",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112908975712993302",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Himenoskyland 我是一个蛮颓镇的啥子章鱼刷子，为了打破有些居民对于“女章是爱扣鼻子的臭屁小学生”的偏见留了长直，被队鱿说“开口跪”，你说得对但是“yeyeyeyes！！”不喜欢打工不喜欢搬鲑鱼卵，因为我不喜欢鲑鱼！鲑鱼们太臭了！！作为自我标榜的“王子”我是不会干这些脏活的！！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1128010587089264640",
+        "conversation_id": "2112908975712993302",
+        "created_at": "2026-10-22T07:45:35.000Z",
+        "display_text_range": [
+          15,
+          145
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T08:45:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113174916128522464"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1626209229542666240",
+              "start": 0,
+              "username": "Himenoskyland"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113174916128522464",
+        "in_reply_to_user_id": "1626209229542666240",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112908975712993302",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Himenoskyland 我是一个蛮颓镇的啥子章鱼刷子，为了打破有些居民对于“女章是爱扣鼻子的臭屁小学生”的偏见留了长直，被队鱿说“开口跪”，你说得对但是“yeyeyeyes！！”不喜欢打工不喜欢搬鲑鱼卵，因为我不喜欢鲑鱼！鲑鱼们太臭了！！作为自我标榜的“王子”我是不会干这些脏活的！！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1626209229542666240",
+        "conversation_id": "2112908975712993302",
+        "created_at": "2026-10-21T14:08:50.000Z",
+        "display_text_range": [
+          0,
+          130
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T15:08:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112908975712993302"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112908975712993302",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 323,
+          "like_count": 9,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我是一个蛮颓镇的啥子鱿鱼狙使，为了打破有些居民对于“男鱿是爱扣鼻子的臭屁小学生”的偏见留了长直，被队鱿说“开口跪”，你说得对但是“yeyeyeyes！！”不喜欢打工不喜欢搬鲑鱼卵，因为我不喜欢鲑鱼！鲑鱼们太臭了！！作为自我标榜的“王子”我是不会干这些脏活的！！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2019-05-13T18:54:16.000Z",
+        "description": "未来/现实失败的中年女人？/永远的宝贝妹妹小盐@Xxnay0621/我的狗@takanashi110998/不混圈\n/勿问渠道/遵医嘱有处方合理使用药物\n提问箱：https://t.co/zxDVG8QqTP",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 33,
+                "start": 23,
+                "username": "Xxnay0621"
+              },
+              {
+                "end": 53,
+                "start": 37,
+                "username": "takanashi110998"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "valence.top/ask/gvu8cyxt3",
+                "end": 104,
+                "expanded_url": "https://valence.top/ask/gvu8cyxt3",
+                "start": 81,
+                "url": "https://t.co/zxDVG8QqTP"
+              }
+            ]
+          }
+        },
+        "id": "1128010587089264640",
+        "is_identity_verified": false,
+        "location": "拓麻歌子星球",
+        "most_recent_tweet_id": "2113174916128522464",
+        "name": "镇静药物全是梦",
+        "pinned_tweet_id": "2108886450255311050",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1128010587089264640/1766977035",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047434191672164352/lyFNZo5S_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2640,
+          "following_count": 609,
+          "like_count": 7736,
+          "listed_count": 0,
+          "media_count": 564,
+          "tweet_count": 5669
+        },
+        "url": "",
+        "username": "uixxixu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-02-16T13:18:24.000Z",
+        "description": "我叫姬野真｜读陀｜打喷3｜oder｜分裂情感性障碍｜INTP｜ftx｜enby🏳️‍⚧️｜he/they｜欢迎oder和酷儿互fo！\n提问箱：https://t.co/xj61wXv6nQ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/skyland57437",
+                "end": 94,
+                "expanded_url": "https://ngl.link/skyland57437",
+                "start": 71,
+                "url": "https://t.co/xj61wXv6nQ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+Y_aYh0eqcfZmY…",
+                "end": 23,
+                "expanded_url": "https://t.me/+Y_aYh0eqcfZmYjZl",
+                "start": 0,
+                "url": "https://t.co/SeILV17tKQ"
+              }
+            ]
+          }
+        },
+        "id": "1626209229542666240",
+        "is_identity_verified": false,
+        "location": "🚪52/88/288/520",
+        "most_recent_tweet_id": "2113165969736790495",
+        "name": "真",
+        "pinned_tweet_id": "2098350567232069947",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1626209229542666240/1792509556",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112564246492131328/BbcMH8HT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 741,
+          "following_count": 315,
+          "like_count": 2508,
+          "listed_count": 1,
+          "media_count": 83,
+          "tweet_count": 1469
+        },
+        "url": "https://t.co/SeILV17tKQ",
+        "username": "Himenoskyland",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
